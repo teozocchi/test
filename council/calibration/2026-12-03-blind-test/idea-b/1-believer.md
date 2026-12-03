@@ -39,5 +39,3 @@ Sources:
 - [TechCrunch, Microsoft may cut Finnish Nokia workforce (July 2014)](https://techcrunch.com/2014/07/16/microsoft-may-axe-one-fifth-of-its-nokia-sourced-finnish-workforce)
 - [AppleInsider, Microsoft confirms elimination of Salo phone unit (Aug 2015)](https://appleinsider.com/articles/15/08/21/microsoft-confirms-elimination-of-nokias-salo-phone-unit-up-to-2300-jobs)
 - [TrainingPeaks, HRV-guided training (cites Kiviniemi 2007)](https://www.trainingpeaks.com/coach-blog/hrv-guided-training/)
-
-Recognition note: I recognised this as Oura (Kickstarter, October 2015) and did not use anything I know about what happened to it later. All the evidence I relied on is dated on or before October 2015, except the TrainingPeaks article, which is undated. I used it only for its citation of the 2007 Kiviniemi study, which predates the pitch.

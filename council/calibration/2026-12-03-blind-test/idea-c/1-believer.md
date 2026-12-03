@@ -31,5 +31,3 @@ Sources:
 - [Mintel juice report](https://reports.mintel.com/display/765427?highlight)
 - [Keurig Green Mountain FY2015 Form 10-K](https://www.sec.gov/Archives/edgar/data/0000909954/000104746915008799/a2226546z10-k.htm)
 - [Coca-Cola Form 10-Q, quarter ended Oct 2015](https://www.sec.gov/Archives/edgar/data/0000021344/000002134415000041/a2015100210-q.htm)
-
-Recognition note: I recognised the real company (Juicero). I left out everything I know about what happened to it afterwards. All the evidence I cited is dated 2014–2015, before the early-2016 pitch date. The market-research pages with 2023–24 figures came up in search, but I didn't use them.

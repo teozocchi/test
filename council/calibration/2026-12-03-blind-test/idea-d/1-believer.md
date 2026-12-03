@@ -43,5 +43,3 @@ Sources (all used content dated on or before early 2017, except where noted):
 - [TechCrunch, Wynd seed funding, Sept 2016](https://techcrunch.com/2016/09/28/wynd-funding/)
 - [EPA, VOCs and indoor air quality (the 2–5x figure comes from 1985 TEAM studies; the page is current, and its "up to 10x" wording may be later than the pitch date)](https://www.epa.gov/indoor-air-quality-iaq/volatile-organic-compounds-impact-indoor-air-quality)
 - [Statista, US residential air purifier market 2015 (figure not verified, treat as an estimate)](https://statista.com/statistics/947248/air-purifier-market-size-united-states)
-
-Recognition note: I recognised the company as Molekule. I did not use anything I know about what happened to it after the pitch date. Some search results contained post-2017 material: 2018–2020 USF and WUSF articles and a later FDA clearance. I deliberately left that out of the argument. The one exception is that the current EPA page's "up to 10x" wording may be dated after the pitch date. The FDA route is mentioned only as a regulatory path that already existed in early 2017.

@@ -43,5 +43,3 @@ Amazon is the only sales channel. One cluster of complaints about swollen or ove
 ## The fatal flaw
 
 **Amazon ratings are not an asset the founder owns.** They attach to listings Amazon controls, they can be bought by competitors, they reset with every new laptop model, and they don't carry over between products. If that is true, there is no moat. What's left is a commodity reseller with higher cell costs and a generous warranty its rivals don't carry, competing in a laptop battery market that sealed batteries and tablets are shrinking, inside a store whose owner sells its own cheap accessories. If reviews cannot become a brand that survives price-cutting and outlasts each listing, do not build this.
-
-Recognition note: I recognised the real company behind the brief. I did not use anything I know about what happened after mid-2011. The sources I relied on are dated September 2010 or earlier, plus one AppleInsider piece from April 2011. One AmazonBasics search result included later growth figures, which I ignored. Claims I made from memory without checking (the Intel thin-laptop push, Dell's adapter warning) are marked unverified above.

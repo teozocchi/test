@@ -20,5 +20,3 @@ Sources:
 - [Amazon FY2010 Form 10-K (SEC)](https://www.sec.gov/Archives/edgar/data/0001018724/000119312511016253/d10k.htm)
 - [InfoWorld: Sales of laptops grew by 43 percent in Q1, says Gartner](https://www.infoworld.com/article/2295618/sales-of-laptops-grew-by-43-percent-in-q1-says-gartner-2.html)
 - [GMA News: Global PC shipments grew 13.8 percent in 2010 (Gartner)](https://gmanetwork.com/news/scitech/content/210464/global-pc-shipments-grew-13-8-percent-in-2010-gartner-study/story)
-
-Recognition note: Yes, I recognised the real company behind the brief, and I deliberately left out anything I know about what happened after mid-2011. Every source I cited is dated February 2011 or earlier.
