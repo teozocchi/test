@@ -46,6 +46,8 @@ Nothing is scheduled while the project is archived. When a candidate category co
 2. **Measured-comfort bedding:** duvets and sheets sold on measured thermal and water-vapour resistance, against "cooling" claims. The checks look promising; demand is the open question.
 3. **A carbon cassette for DIY purifiers:** a cheap product #0 for building an audience, not a company.
 
+**Off the shortlist: First Principle as the referee (power-bank testing): killed by the council on 2026-12-03** ([ledger](council/ledger.md)). techtest.org and lygte-info already publish measured Wh for free, and the money doesn't show up. The council recommends two changes before the next session: count independent testers under check 3, and give any non-product idea a money check with a number and a deadline.
+
 Optional groundwork that keeps its value while archived:
 - [ ] Trademark groundwork: a TMview check for national marks, and a read of Ab Initio's full goods list.
 - [ ] Domain and social handles for "First Principle".
